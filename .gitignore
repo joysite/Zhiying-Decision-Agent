@@ -1,0 +1,30 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+
+# Runtime data
+logs/
+*.log
+
+# Local databases and runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/
+.cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
